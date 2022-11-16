@@ -13,3 +13,7 @@ _**Queue Storage contains the following components:**_
 * **Queue** : A queue contains a set of messages. The queue name must be all lowercase.
 
 * **Message** : A message, in any format, of up to 64 KB. Before version 2017-07-29, the maximum time-to-live allowed is seven days. For version 2017-07-29 or later, the maximum time-to-live can be any positive number, or -1 indicating that the message doesn't expire. If this parameter is omitted, the default time-to-live is seven days.
+
+**Azure queue storage diagram**
+
+![azure queue storage (1)](https://user-images.githubusercontent.com/92291258/202100908-dc43ade1-34ac-46e4-9511-0e471da6abd7.png)
