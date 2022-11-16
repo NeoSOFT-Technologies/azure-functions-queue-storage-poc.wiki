@@ -5,3 +5,7 @@
 
 ### [Azure Queue Storage](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Azure-Queue-Storage)
 ### [Azure Funtion](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Azure-Funtion)
+
+* [Triggers](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Triggers)
+* [Dependency Injection](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Dependency-Injections)
+* [Publish to Azure](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Publish-Azure)
