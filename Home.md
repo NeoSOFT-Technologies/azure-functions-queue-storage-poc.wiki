@@ -20,7 +20,7 @@ _**Queue Storage contains the following components:**_
 
 ![azure queue storage (1)](https://user-images.githubusercontent.com/92291258/202100908-dc43ade1-34ac-46e4-9511-0e471da6abd7.png)
 
-## Azure Function
+## Azure Functions
 
 Azure functions is a serverless concept of cloud native design that allows a piece of code deployed and execute without any need of server infrastructure, web server, or any configurations. Azure functions can be written in multiple languages such as C#, Java, JavaScript, TypeScript, and Python.
 
