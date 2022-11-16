@@ -6,6 +6,7 @@
 > *You focus on the code that matters most to you, in the most productive language for you, and Azure Functions handles the rest.*
 
 **Create an Azure Function**
+
 There are 3 ways to create an Azure Function.
 
 1. [Visual Studio](#using-visual-studio)
