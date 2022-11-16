@@ -4,7 +4,7 @@ Azure Queue Storage implements cloud-based queues to enable communication betwee
 
 ### Steps:
 1. Create an [Azure Storage Account](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Azure-Storage-Account) with the help of Azure Portal.
-1. Add Storage Queue.
+1. Create Storage Queue in Azure Storage Account.
 1. Create a .NET Core application. For simplicity, this app will both send and receive messages through the queue.
   In a console window (such as cmd, PowerShell, or Azure CLI), use the dotnet new command to create a new console app with the any name as you want.
 Example:
