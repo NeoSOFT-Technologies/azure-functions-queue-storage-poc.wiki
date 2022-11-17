@@ -2,19 +2,16 @@
 
 Triggers cause a function to run. A trigger defines how a function is invoked and a function must have exactly one trigger. Triggers have associated data, which is often provided as the payload of the function.
 
+![azure function triggers](https://user-images.githubusercontent.com/92291258/202390774-61c9ee08-f67c-4329-a27c-38ab19981336.png)
+
 _**There are many types of triggers**_
 
-* **HTTP Trigger**
-This trigger gets fired when the HTTP request comes.
+* **HTTP Trigger** - This trigger gets fired when the HTTP request comes.
 
-* **Queue Trigger**
-This trigger gets fired when any new messages come in an Azure Storage Queue.
+* **Queue Trigger** - This trigger gets fired when any new messages come in an Azure Storage Queue.
 
-* **Generic Webhook**
-This trigger gets fired when the Webhook HTTP requests come from any service that supports Webhooks.
+* **Service Bus Trigger** - This trigger is fired when a new message comes from a service bus queue or topic.
 
-* **GitHub Webhook**
-This trigger is fired when an event occurs in your GitHub repositories. The GitHub repository supports events such as Branch created, delete branch, issue comment, and Commit comment.
+* **Timer** - A scheduled job reads Blob Storage contents and creates a new Azure Cosmos DB document.
 
-* **Service Bus Trigger**
-This trigger is fired when a new message comes from a service bus queue or topic.
+* **Event Grid** - The Event Grid is used to read an image from Blob Storage and a document from Azure Cosmos DB to send an email.
