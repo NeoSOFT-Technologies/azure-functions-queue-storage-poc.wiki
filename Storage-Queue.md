@@ -1,4 +1,6 @@
 ### Introduction
+Queue is basically a line of things that waiting to be get processed. Azure Queue Storage is a service for storing large numbers of messages.
+Here it allows you to create the backlog of work which will be asynchronously get processed.
 
 ### Steps to create Storage Queue:
 
