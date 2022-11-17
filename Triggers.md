@@ -14,6 +14,6 @@ _**There are many types of triggers**_
 
 * **Service Bus Trigger** - This trigger is fired when a new message comes from a service bus queue or topic.
 
-* **Timer** - A scheduled job reads Blob Storage contents and creates a new Azure Cosmos DB document.
+* **Timer** - It will trigger a function on a specific schedule.
 
-* **Event Grid** - The Event Grid is used to read an image from Blob Storage and a document from Azure Cosmos DB to send an email.
+* **Event Grid** - It will run a function whenever eventgrid recieves a new event.
