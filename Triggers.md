@@ -6,6 +6,8 @@ Triggers cause a function to run. A trigger defines how a function is invoked an
 
 _**There are many types of triggers**_
 
+![azure function triggers](https://user-images.githubusercontent.com/92291258/202393455-6f33239e-8c15-48aa-93f2-2485f2ccac64.gif)
+
 * **HTTP Trigger** - This trigger gets fired when the HTTP request comes.
 
 * **Queue Trigger** - This trigger gets fired when any new messages come in an Azure Storage Queue.
