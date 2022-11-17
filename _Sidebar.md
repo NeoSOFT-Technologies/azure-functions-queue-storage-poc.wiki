@@ -5,7 +5,7 @@
 * [Azure Function App](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Azure-Function-App)
 
 ### [Azure Queue Storage](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Azure-Queue-Storage)
-### [Azure Funtion](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Azure-Function)
+### [Azure Function](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Azure-Function)
 
 * [Introduction](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Azure-Function)
 * [Triggers](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Triggers)
