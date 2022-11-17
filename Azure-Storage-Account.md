@@ -13,11 +13,11 @@ An Azure storage account contains all of your Azure Storage data objects, includ
 ![step1](https://user-images.githubusercontent.com/88362571/202361333-31942ff6-a1e6-4294-850e-71f4270ebf77.png)
 
 
-#2. Fill the Necessary details like resource group, unique name for the storage account, etc. as below.
+#2. Fill the Necessary fields like resource group, unique name for the storage account, etc. as below.
 ![step2](https://user-images.githubusercontent.com/88362571/202361338-50c87eaa-d4da-4ca7-ba79-b847dd5d1882.png)
 
 
-#3.After filling add the details click on review and create button. After this storage account will get created as below.
+#3.After filling the details click on review and create button. After this storage account will get created as below.
 ![image3](https://user-images.githubusercontent.com/88362571/202361973-33c5cbce-754b-4d93-9e8c-a1c6b558c1ba.png)
 
 
