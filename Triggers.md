@@ -1,4 +1,4 @@
-# Triggers
+### Introduction
 
 Triggers cause a function to run. A trigger defines how a function is invoked and a function must have exactly one trigger. Triggers have associated data, which is often provided as the payload of the function.
 
