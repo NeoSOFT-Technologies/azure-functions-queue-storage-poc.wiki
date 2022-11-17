@@ -5,6 +5,8 @@
 * [Azure Function App](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Azure-Function-App)
 
 ### [Azure Queue Storage](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Azure-Queue-Storage)
+* [Adding messages to storage queue](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Adding-message)
+* [Retrieving messages from storage queue](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Retrieving-messages)
 ### [Azure Function](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Azure-Function)
 
 * [Introduction](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/Azure-Function)
