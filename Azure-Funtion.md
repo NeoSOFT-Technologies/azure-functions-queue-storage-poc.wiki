@@ -17,7 +17,7 @@ There are 3 ways to create an Azure Function.
 Step 1: Create a new project in Visual Studio using Azure Function template.
 ![Azure Function Project in Visual Studio](https://user-images.githubusercontent.com/92164758/202164057-5a8cc9c5-356d-461e-adad-6a9d1a9e3fd8.png)
 
-Step 2:- Provide basic settings required including [trigger](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/triggers).
+Step 2:- Provide basic settings required including [trigger](https://github.com/NeoSOFT-Technologies/azure-functions-queue-storage-poc/wiki/triggers). It would ask for Azure storage account, you can select **Storage Emulator** for development.
 
 Step 3:- Rename the Function
 The FunctionName method attribute sets the name of the function, which by default is generated as Function1. Since the tooling doesn't let you override the default function name when you create your project, take a minute to create a better name for the function class, file, and metadata.
