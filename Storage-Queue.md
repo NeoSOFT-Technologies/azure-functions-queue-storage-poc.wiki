@@ -12,4 +12,4 @@
 ![queuestep3](https://user-images.githubusercontent.com/88362571/202362413-1c554d38-2f29-40ae-ac97-88c611ed6d73.png)
 
 
-#4. When you open Queue it will have follwing by default fields.
+#4. When you open Queue it will have following by default fields.
