@@ -32,4 +32,4 @@ Now it should look like
 [FunctionName("HttpExample")]
 public static async Task<IActionResult> Run([HttpTrigger(AuthorizationLevel.Anonymous, "get", "post", Route = null)] HttpRequest req, ILogger log)
 ```
-Now you can run the function locally for HttpTrigger, you will an URL where that function would be running (just like any API).
+Now you can run the function locally for HttpTrigger, there would be an URL where that function would be running (just like any API).
